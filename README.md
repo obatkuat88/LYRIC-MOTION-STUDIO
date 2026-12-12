@@ -71,4 +71,4 @@ npm run render -- --project ./song.cli-project.json --audio ./song.mp3 --out ./r
 
 - Browser-based export uses WebCodecs when supported and falls back to MediaRecorder where possible.
 - The CLI renderer uses Playwright and FFmpeg installed on the local machine; it does not upload project or audio files to a remote rendering service.
-- The repository does not currently include an open-source license.
+- The project source is licensed under the [MIT License](./LICENSE). Third-party libraries and assets retain their own licenses.
