@@ -1,0 +1,12 @@
+{
+  "name": "lyric-motion-studio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.mjs",
+    "render": "node render-cli.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.0"
+  }
+}
